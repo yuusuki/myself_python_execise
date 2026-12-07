@@ -1,0 +1,29 @@
+print("hello world")
+print("hello world")
+# 定义一个钱包的钱数
+money=50
+print("钱包还有：",money,"元")
+# 买了一个10块钱的冰激凌
+money=money-10
+print("钱包还有：",money,"元")
+a=type(money)
+# 记得用变量储存数据类型再输出                                                                     变量
+print(a)
+a=str(a)
+print(type(a))
+#任何**都能转字符串，但是只有数字才能转int/float                                              数据类型转换
+# int能转float，但float转int时会丢失掉小数部分
+floatnum=11.14
+print(type(floatnum))
+int(floatnum)
+int_num=int(floatnum)
+# 变量名只能由字母，数字，下划线“_”组成，"-"不行，且不能数字开头
+print(type(int_num),int_num)
+"""标识符的命名:                                                                              标识符
+1.不推荐使用中文
+2.不能用数字开头
+3.可以用下划线,中文，英文
+4.大小写是敏感的
+5.不能是关键词"""
+# 错误代码示范:1_name="范仲淹"
+# 命名规范:简洁，明了，单词之间用下划线分割，英文字母全部小写
