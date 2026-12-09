@@ -1,0 +1,28 @@
+#                                                                                   字符串的格式化2
+# 使用“f{}”进行快速格式化，注意f在引号外表示命令,{}在引号内占位
+# 输出正确结构：print("其他内容%f"%（变量）)
+name="spaceX"
+setup_year="2022?"
+price=112.357
+print(f"公司{name},设立年份{setup_year},今日股票价格为{price}")
+#                                                                      直接对表达式进行格式化省去变量
+# 表达式:有结果的代码
+print("2*3的结果是:%d"%(2*3))
+print(f"2*3的结果是:{2*3}")
+print("字符串在Python中的数据类型是:%s"%type("字符串"))
+#                                                                                       input
+print("请告诉我你的名字")
+# name=input()
+#print("我知道了，kiminonamaiwa:",name)# or %s"%name
+# input输入的内容默认都是字符串，注意将内容中的数据类型进行转化
+print(type(name))
+# input(请告诉我你的名字)  也能达到上述效果
+#                                                                             布尔类型和比较运算符
+#布尔类型可以直接定义，也可以通过比较运算来获得
+bool_1=True
+print(type(bool_1))
+num1=114
+num2=233
+print("114是否等于233?",num1==num2)
+print(f"114是否不等于233？{num1!=num2}")
+print(f"114>=233的结果是？{num1>=num2}")
