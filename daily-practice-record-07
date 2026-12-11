@@ -1,0 +1,27 @@
+import random
+num=random.randint(1,100)
+i=1
+guess_num=int(input("欢迎来和电子猫娘玩猜数字游戏，赢了没奖励，输了就再猜一次，请（在1到100内）输入你猜的数字吧"))
+while guess_num!=num:
+    if guess_num>num:
+        print("不对哦，太大了喵")
+    elif guess_num<num:
+        print("不对哦，你猜小了喵")
+    guess_num=int(input("再猜一次吧"))
+    i+=1
+print("恭喜你猜对了喵，你是在第%d轮猜对的喵"%i)
+"""老师的版本(直接使用布尔类型作为控制循环是否进行的条件)：
+flag = True
+guess_num=int(input("请输入你猜测的数字"))
+while flag:
+    if guess_num==num:
+        flag=False
+    else:
+        if guess_num>num:
+        print("大了")
+        elif guess_num<num:
+        print("小了")
+    print("再猜一次吧")
+    此处省略老师的计数代码"""
+
+# 老师的写法是工业写法，扩展性较强，我的不好扩展和额外加东西
