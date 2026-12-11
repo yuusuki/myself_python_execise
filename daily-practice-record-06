@@ -1,0 +1,27 @@
+import random
+num=random.randint(1,10)
+print("来玩猜数字小游戏吧")
+guess_num=int(input("请输入你猜的数字（1到10）"))
+if guess_num==num:
+    print("？！开了？！")
+else:
+    if guess_num>num:
+        print("大了")
+    elif guess_num<num:
+        print("小了")
+    print("杂鱼杂鱼，再给你一次机会")
+    guess_num=int(input())
+    if guess_num==num:
+        print("可以可以，有点实力")
+    else:
+        if guess_num>num:
+            print("大了")
+        elif guess_num<num:
+            print("小了")
+        print("人机，最后一次机会了嗷")
+        guess_num=int(input())
+        if guess_num==num:
+            print("切，勉强算你赢了吧")
+        else:
+            print("fvv✌️")
+            print("正确答案是%d"%num)
