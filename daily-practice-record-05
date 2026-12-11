@@ -1,0 +1,34 @@
+
+#                                                                                 while循环语句
+# while的条件需要得到布尔类型，true表示继续循环，false表示结束循环
+# 需要优先设置循环终止的条件
+# 注意空格缩进
+xunhuancishu=0# 循环次数
+num=1
+answer=1
+while xunhuancishu<99:
+    num=num+1
+    answer=answer+num
+    xunhuancishu=xunhuancishu+1
+print(answer)
+"""感觉不如:
+i=0
+sum=0
+while i<100:
+    i=i+1
+    sum+=i
+print(sum)"""
+# while嵌套循环的注意条件：
+# 运行时，会先执行外层，再循环执行内层，内层满足条件循环结束后再进行下一轮外层循环
+# 一个小功能：不想让print换行输出时可以print("....",end='')
+# 第二个小功能：想让不同行字符串对齐时可以用print("hello\tworld"),\t应置于你想让他们断开加一个空格并上下两行对齐的地方
+#                                                                                                             for循环
+for x in name:
+    print(x)
+# for 循环是依次循环 格式：for 临时变量 in 待处理数据集（序列）
+name = "mingrideyekongshaojiebancongjinwanghoualiceinlengdongku"
+sum=0
+for x in name:
+    if x == "i":
+        sum+=1
+print(f"此字符串内共有{sum}个i")
